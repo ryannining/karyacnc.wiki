@@ -49,3 +49,15 @@ Retrace smoothness - mengatur efek penghalusan pada saat gambar dipaste.
 * **Flipx** - membalik gambar
 * **Rotate** - memutar gambar 90derajat
  
+## Hasil GCODE
+
+Hasil Gcode bisa digunakan dengan mengkopi dan memakainya di software lain seperti Repetier Host, dll. Yang perlu diperhatikan saat memakai software lain , aktifkan mode Ping-pong pada komunikasinya.
+
+Ada 3 jenis GCODE yang dihasilkan
+
+* Preview - menggerakkan mesin mengitari area yang akan dipakai, bermanfaat untuk melihat apakah area yang dipakai cukup.
+* Init - ini ga penting si :smile: 
+* **GCODE** - ini yang paling penting.
+
+Untuk melihat simulasi hasil gcode ada tombol link ke website yang menyediakan simulasi, cukup copy dan paste hasil GCODE ke web tersebut dan klik PLOT.
+
