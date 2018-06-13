@@ -12,3 +12,6 @@ Setelah tekan Ok. Di list extension akan muncul aplikasi ini. Atau buka `chrome:
 Dengan aplikasi ini, maka tombol [?] akan mengeluarkan daftar Com Port, pilih com port yang sesuai dan klik connect.
 
 Selanjutnya mesin bisa dikontrol langsung dari sini.
+
+![image](https://user-images.githubusercontent.com/11457832/41345342-858b6e86-6f2d-11e8-9d54-5ec8b945272d.png)
+
