@@ -11,24 +11,24 @@ Untuk laser hanya support firmware karyakontroller, dimana data laser dikirim se
 
 ## Settings
 
-*Width - resolusi gambar ke mesin, makin tinggi makin halus, makin berat proses pembuatan gcodenya. maksimal 1000
-*Dither - Grayscale (w.i.p), floyd, sierra, clustered.
-*Gamma - 1 = normal, naik tambah terang, turun tambah gelap
-*Ramdom - Efek titik random
-*Invert - Membalik hitam dan putih
+* Width - resolusi gambar ke mesin, makin tinggi makin halus, makin berat proses pembuatan gcodenya. maksimal 1000
+* Dither - Grayscale (w.i.p), floyd, sierra, clustered.
+* Gamma - 1 = normal, naik tambah terang, turun tambah gelap
+* Ramdom - Efek titik random
+* Invert - Membalik hitam dan putih
 
 Mesin - CNC, Laser
 DPI - menentukan ukuran di mesin (tampil di kolom bawahnya)
 
 ### LASER
 
-*Speed - kecepatan
-*Pixel shift - Supaya bolak balik rata
-*Tools on/off - ?
+* Speed - kecepatan
+* Pixel shift - Supaya bolak balik rata
+* Tools on/off - ?
 
 ### CNC
-*Tools on - nilai `cncz` akan diganti sesuai posisi down
-*Tools off - Naikkan head, makin kecil z, makin cepet keseluruhan proses, tapi resiko
+* Tools on - nilai `cncz` akan diganti sesuai posisi down
+* Tools off - Naikkan head, makin kecil z, makin cepet keseluruhan proses, tapi resiko
 CNC Zdown - kedalaman turun
  
 ## 2 proses
