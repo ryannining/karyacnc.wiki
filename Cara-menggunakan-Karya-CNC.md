@@ -1,6 +1,6 @@
 # Proses memindahkan objek ke karyacnc
 
-Karya cnc bisa dibuka di website [KaryaCNC web](http://www.tokosenterled.com/cnc) , atau setiap pembelian WEMOS D1 CNC control maka didalam flash wemos sudah disertakan, sehingga untuk memakainya tinggal membuka browser dan bisa mengontrol mesinnya juga.
+Karya cnc bisa dibuka di website <a href="http://www.tokosenterled.com/cnc" target=new/>KaryaCNC Online</a> , atau setiap pembelian WEMOS D1 CNC control maka didalam flash wemos sudah disertakan, sehingga untuk memakainya tinggal membuka browser dan bisa mengontrol mesinnya juga.
 
 Untuk memakai software ini dibutuhkan corel. Semua objek gambar di corel bisa diubah ke GCODE. Yaitu dengan cara copy (Ctrl+C) objek yang akan dipakai di corel
 
