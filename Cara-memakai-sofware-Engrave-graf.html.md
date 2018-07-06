@@ -17,8 +17,8 @@ Untuk laser hanya support firmware karyakontroller, dimana data laser dikirim se
 * Ramdom - Efek titik random
 * Invert - Membalik hitam dan putih
 
-Mesin - CNC, Laser
-DPI - menentukan ukuran di mesin (tampil di kolom bawahnya)
+* Mesin - CNC, Laser
+* DPI - menentukan ukuran di mesin (tampil di kolom bawahnya)
 
 ### LASER
 
@@ -29,7 +29,7 @@ DPI - menentukan ukuran di mesin (tampil di kolom bawahnya)
 ### CNC
 * Tools on - nilai `cncz` akan diganti sesuai posisi down
 * Tools off - Naikkan head, makin kecil z, makin cepet keseluruhan proses, tapi resiko
-CNC Zdown - kedalaman turun
+* CNC Zdown - kedalaman turun
  
 ## 2 proses
 
