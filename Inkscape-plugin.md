@@ -4,7 +4,8 @@ And restart inkscape.
 
 After that, open the extension.
 
-![image](https://user-images.githubusercontent.com/11457832/51594744-b60cf980-1f27-11e9-8e19-66dc2ff66a4d.png)
+![image](https://user-images.githubusercontent.com/11457832/51594765-c45b1580-1f27-11e9-9e5d-90abb680a6c9.png)
+
 
 Port is the port of the karyacnc chrome apps. You can change the port on karya cnc on Machine settings.
 ![image](https://user-images.githubusercontent.com/11457832/51594672-91188680-1f27-11e9-9ec2-5a88a0e2dc3b.png)
